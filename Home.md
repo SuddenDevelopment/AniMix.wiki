@@ -2,6 +2,7 @@
 The Blender StopMotion Addon is designed at the moment to work with a suite of tools.
 1. AnimAll Addon: ..........
 2. Anim Controls Addon: ..........
+3. Review Tool Addon: ..........
 
 
 ## Welcome Contributors
@@ -11,7 +12,7 @@ All contributors are welcome. This means people who are Testers, Animation hobby
 ***
 
 ## Somethings to consider
-Blender is a big program and there aren't too many people who understand all of it. So do the best you can, and ask lots of questions, be patient, take a breath, because it's a long life and we all need to live together. Below are some rapid-fire tips on how to help you and everyone else out too communicate more effectively. Most importantly take your time to think and write a little, about what it is that you are wanting to say, do, or achieve.
+Blender is a big program and there aren't too many people who understand all of it. So do the best you can, and ask lots of questions, be patient, and take a breath. It's a long life and we all need to live together. Below are some rapid-fire tips on how to help you and everyone else out to communicate more effectively. Most importantly take your time to think and write a little, about what it is that you are wanting to say, do, or achieve.
 
 > ### Tools for better Communications:
 > 1. OBS: https: _Screen Recording software._ https://obsproject.com/
