@@ -41,12 +41,7 @@ Right & Left of the timeline indicators playhead. This is like deleting a keyfra
 1. **Click:** insert a blank keyframe to the **Right** of the timeline indicators playhead.
 2. **Ctrl +Click:** insert a blank keyframe to the **Left** of the timeline indicators playhead.
 
-![Key Insert Many Blank](https://user-images.githubusercontent.com/16330340/213633772-a9aab5bb-497b-4b84-a4ef-f507ec06f00c.png)
-**Insert Multiple Blank keyframes:** Numerical value set how many blank keyframes will be added to the timeline indicators playhead.
 
-**Button behaviors:**
-1. **Click:** insert multple blank keyframe to the **Right** of the timeline indicators playhead.
-2. **Ctrl +Click:** insert multple blank keyframe to the **Left** of the timeline indicators playhead.
 
 ___
 ### Duplicate
