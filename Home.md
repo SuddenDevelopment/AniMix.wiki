@@ -1,16 +1,16 @@
 ## Blender StopMotion.
-The Blender StopMotion Addon is designed at the moment to work with a suite of tools that are in a state of development.
-1. AnimAll + Autokey Addon: https://github.com/SuddenDevelopment/animall-autokey
-2. Anim Controls Addon: ..........
-3. Review Tool Addon: ..........
+The Blender StopMotion Addon is designed to work with a suite of tools that are in a constant state of development.
+1. AnimAll-Autokey Addon: [https://github.com/SuddenDevelopment/animall-autokey](https://github.com/SuddenDevelopment/animall-autokey)
+2. StopMotion Addon: [https://github.com/SuddenDevelopment/StopMotion](https://github.com/SuddenDevelopment/StopMotion)
+3. Review Tool Addon: _(In development - Not Released)_
 
 
 ## Welcome Contributors
-All contributors are welcome. This means people who are Testers, Animation hobbyists and seasoned professionals, coders. the purpose here is to take Blender's current toolset and Simplify, build upon, extend, and refine the animation process for TV cutout animation & Hand drawn Ink and Paint Tradigital animation.
+All contributors are welcome. This means people who are Testers, Animation hobbyists and seasoned professionals, coders. The purpose here is to take Blender's current toolset and Simplify, build upon, extend, and refine the animation process for TV cutout animation & Hand drawn Ink & Paint tradigital animation.
+
 
 
 ***
-
 ## Somethings to consider
 Blender is a big program and there aren't too many people who understand all of it. So do the best you can, ask lots of questions, be patient, and take a breath. It's a long life and we all need to live together. Below are some rapid-fire tips on how to help you and everyone else out to communicate more effectively. Most importantly take your time to think and write a little, about what it is that you are wanting to say, do, or achieve.
 
