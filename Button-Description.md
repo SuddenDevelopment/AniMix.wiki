@@ -1,8 +1,3 @@
-### Onion Skin
-![Onion skin](https://user-images.githubusercontent.com/16330340/210032111-59b4b464-a281-49f7-922d-95342204aa7e.png)
-**Onion Skin**
-Onion Skin enables the ability to see pre and post-frames of the currently active frame.
-
 ![Pin Frame](https://user-images.githubusercontent.com/16330340/213637223-5090a8aa-d5e4-4542-ba72-7d54f7f39b98.png)
 **Pin Frame:** Sets the selected object/s to be used as a reference object for working in and out of poses.
 
