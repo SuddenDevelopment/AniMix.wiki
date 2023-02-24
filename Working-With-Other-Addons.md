@@ -3,10 +3,10 @@ Most add-ons are designed independently. This leaves plenty of room for conflict
 
 ## Recommended addons
 1. **Lock Viewport:**  [https://github.com/Pullusb/GP_lock_frame](https://github.com/Pullusb/GP_lock_frame)
-1. GP Lock Viewport addon is great for quickly locking the viewport so it doesn't move.
+GP Lock Viewport addon is great for quickly locking the viewport so it doesn't move.
 
 1. **Viewport Scrub:** [https://github.com/Pullusb/viewport_timeline_scrub](https://github.com/Pullusb/viewport_timeline_scrub)
-1. Viewport scrubs works within all timelines and the 3D viewport for scrubbing the timeline.
+Viewport scrubs works within all timelines and the 3D viewport for scrubbing the timeline.
 
 1. **ZPush:**  [https://gitlab.com/andarta.pictures/blender/gp_z_push](https://gitlab.com/andarta.pictures/blender/gp_z_push)
 ZPush is an excellent addon for cutout animation offering the user the capability to move the curves forwards and backward in space along a single axis.
