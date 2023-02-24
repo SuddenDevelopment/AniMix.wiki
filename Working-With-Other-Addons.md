@@ -27,7 +27,7 @@ Excellent addon for collecting reference from outside of Blender work best with 
 Great for pushing animation and running quick test and baking animation.
 
 1. **Sound Wave Display:**  [https://github.com/Pullusb/sound_waveform_display](https://github.com/Pullusb/sound_waveform_display)
-Previewing sound waves is super important for lip sync and being able to the correct beats so your animation looks more apeal.
+Previewing sound waves is super important for lip sync and being able to the correct beats so your animation looks more appeal.
 
 1. **Quick Render:**  [https://github.com/Pullusb/Quick_render](https://github.com/Pullusb/Quick_render)
 Pure awesomeness for getting work done and pushing out those test animations.
